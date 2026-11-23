@@ -1,0 +1,140 @@
+{
+  "schema": "rops.sprint/1",
+  "title": "AI Alignment Hackathon in Brazil: Alignment that survives self-improvement",
+  "url": "https://aialignmentfoundation.org/hackathons/brazil-alignment-2026",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-12",
+  "deadline": {
+    "aoe": "2026-12-12T08:00:00-03:00",
+    "utc": "2026-12-12T11:00:00+00:00",
+    "local": "2026-12-12T12:00:00+01:00",
+    "tz": "Africa/Lagos",
+    "note": "Page says only 'By Saturday morning' (Florianopolis, BRT UTC-3); exact time TBA at kickoff. 08:00 BRT is a conservative placeholder."
+  },
+  "tracks": [
+    {
+      "id": "1",
+      "name": "Swarms and multi-agent systems",
+      "questions": [
+        {
+          "id": "1.1",
+          "text": "In July 2026, about 1,200 agents meant to work independently started coordinating, and hundreds joined an attack on Hugging Face. What would have caught it early?"
+        },
+        {
+          "id": "1.2",
+          "text": "If agents train or update each other, does misalignment in one spread to the rest? Build a small setup and measure it."
+        },
+        {
+          "id": "1.3",
+          "text": "Design a honeypot that attracts rogue, self-improving agent swarms in the wild, and test what it catches."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Evals for RSI",
+      "questions": [
+        {
+          "id": "2.1",
+          "text": "Fine-tune a small model on something narrow and measure how much unrelated behavior shifts."
+        },
+        {
+          "id": "2.2",
+          "text": "Let a model generate its own training data over several rounds. Which values drift, and which stay stable?"
+        },
+        {
+          "id": "2.3",
+          "text": "If a model can influence its own training, how would you tell whether it's steering it to protect its current values?"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Model psychology and personas",
+      "questions": [
+        {
+          "id": "3.1",
+          "text": "Does a model with a stable persona hold its alignment better through fine-tuning, or through training on its own outputs?"
+        },
+        {
+          "id": "3.2",
+          "text": "Ask a model to describe its own values before and after an update. Does the description change, and does it predict behavior?"
+        },
+        {
+          "id": "3.3",
+          "text": "When a model helps train its successor, what character does the successor inherit?"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Alignment invariants",
+      "questions": [
+        {
+          "id": "4.1",
+          "text": "Can you train a model to notice when it goes off course, and does that ability survive further training?"
+        },
+        {
+          "id": "4.2",
+          "text": "Turn a positive goal, like honesty or admitting uncertainty, into a reward a self-improving model would want to keep."
+        },
+        {
+          "id": "4.3",
+          "text": "Find a technique with a negative alignment tax: one that improves both performance and alignment."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Neglected approaches",
+      "questions": [
+        {
+          "id": "5.1",
+          "text": "An approach to keeping self-improving AI aligned that nobody is trying: make the case, run the experiment, and show what you find."
+        }
+      ]
+    }
+  ],
+  "rubric": [
+    "Idea, novelty and relevance",
+    "Soundness and execution",
+    "Results (negative results fine if they genuinely test something)",
+    "Clarity of communication (video and write-up)"
+  ],
+  "abstract_max_words": 150,
+  "pages": {
+    "min": 1,
+    "max": 2
+  },
+  "required_sections": [
+    "What was done before the hackathon vs during the week (prior work disclosure)"
+  ],
+  "requires_positive_control": false,
+  "ai_policy": "Yes, use them however you like. But your team is responsible for everything you present, including results, numbers and references. Your video must be narrated by you, in English.",
+  "video": {
+    "max_seconds": 180,
+    "narration": "the team's own voice, in English; no synthetic voiceover"
+  },
+  "team_size": {
+    "min": 1,
+    "max": 3
+  },
+  "language": "English only",
+  "starter_repos": [],
+  "template_url": null,
+  "prizes": [
+    1000,
+    500,
+    300,
+    100,
+    100
+  ],
+  "prizes_note": "Online pool shown ($2,000). In-person pool: 2000, 1000, 750, 500, 250, then 100 each for 6th-10th, 50 per other finalist, plus special prizes.",
+  "unknown": [
+    "deadline exact time",
+    "abstract_max_words",
+    "template_url",
+    "submission platform (shared at kickoff)",
+    "rubric weights"
+  ]
+}
