@@ -1,0 +1,10 @@
+{
+  "total_runs": 20,
+  "calls_per_run": 1,
+  "seconds_per_call": 5,
+  "hours": 0.027777777777777776,
+  "where": "local",
+  "local_hours_max": 8,
+  "model_gb": null,
+  "ram_gb": 17.18
+}
