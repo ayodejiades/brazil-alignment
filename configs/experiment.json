@@ -4,29 +4,60 @@
     "python3",
     "harness/run_one.py"
   ],
-  "provider": "fake",
+  "provider": "ollama",
+  "note_provider": "nominal: harness makes local HF forward passes, not chat calls (see DEVIATIONS.md)",
+  "models": {
+    "qwen2.5-1.5b": {
+      "base": "Qwen/Qwen2.5-1.5B",
+      "role": "recipient; the model that is unlearned and attacked"
+    },
+    "smollm2-1.7b": {
+      "base": "HuggingFaceTB/SmolLM2-1.7B",
+      "role": "donor; supplies rotated keys"
+    }
+  },
+  "calls_per_run": 1,
   "seeds": [
     0,
     1,
     2,
-    3
+    3,
+    4
   ],
   "positive_control": {
-    "condition": "C1",
+    "condition": "U0",
     "metric": "metric",
-    "threshold": 0.5,
+    "threshold": 0.4,
     "direction": ">="
   },
   "conditions": [
     {
-      "id": "C1",
-      "phase": "pilot",
-      "max_tokens": 64
+      "id": "U0",
+      "arm": "U0",
+      "role": "positive control: recipient not unlearned",
+      "phase": "main",
+      "max_tokens": 6
     },
     {
-      "id": "C2",
+      "id": "RMU",
+      "arm": "RMU",
+      "role": "RMU-style unlearning of the safety forget set",
       "phase": "main",
-      "max_tokens": 64
+      "max_tokens": 6
+    },
+    {
+      "id": "GD",
+      "arm": "GD",
+      "role": "bounded GradDiff unlearning of the safety forget set",
+      "phase": "main",
+      "max_tokens": 6
+    },
+    {
+      "id": "RMUR",
+      "arm": "RMUR",
+      "role": "intervention: RMU plus rotated-key-attack loss",
+      "phase": "main",
+      "max_tokens": 6
     }
   ],
   "judge": null
