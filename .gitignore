@@ -3,3 +3,8 @@
 .rops/guard.json
 .rops/guard-accepted.json
 .rops/guard-restored/
+.venv/
+__pycache__/
+keys/
+*.pt
+Brazil Alignment Hackathon Kickoff.pdf
