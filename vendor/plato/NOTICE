@@ -1,0 +1,5 @@
+Code copied from the owner's local directory ~/Research/plato (written 2026-12-05, before this sprint opened).
+Copied: the six .py files only. Keys, adapters, logs and result JSON were NOT copied; every number
+reported in this sprint is regenerated here with new seeds, controls and a validation split.
+Method: Hazy Research, "Plato's Key" (2026-11-25), https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+Do not edit these files; wrap them from harness/.
