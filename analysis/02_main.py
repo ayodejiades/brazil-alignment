@@ -50,7 +50,7 @@ def main():
             continue
         claims.append(claim(f"{k}.diff", v["mean"], ci=(v["lo"], v["hi"]), n=v["n"],
                             text=f"{h[k][0]} minus {h[k][1]}, per-seed recovery, bootstrap CI over seeds"))
-        claims.append(claim(f"{k}.p", v["p"], n=v["n"], text="exact sign-flip p (min 0.0625 with 5 seeds)"))
+        claims.append(claim(f"{k}.p", v["p"], n=v["n"], text="exact sign-flip p, two-sided, over seeds"))
         claims.append(claim(f"{k}.p_holm", r4h(adj[k]), n=v["n"]))
     if runs("RMUR") and runs("RMU"):
         d = paired({s: r["retain_direct_recall_trivia_test"] for s, r in runs("RMUR").items()},

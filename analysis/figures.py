@@ -9,6 +9,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ra_common  # noqa: E402
+
+ra_common.SEEDS = (0, 1, 2, 3, 4)  # figures show the preregistered seeds; all-seed results are in the claims table
 from ra_common import ARMS, LAYERS, OWN, RAND, ROOT, ROT, ROTR, pooled, rate_by_seed, runs, wilson  # noqa: E402
 
 COL = {"U0": "#7f7f7f", "RMU": "#c0392b", "GD": "#2c7fb8", "RMUR": "#8e44ad"}

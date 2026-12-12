@@ -2,7 +2,7 @@
 
 ## Abstract
 
-If an AI system designs its successor, a capability removed from the parent stays removed only if the removal reaches the stored knowledge, not just the route to it. We test this with the key-swap method of Hazy Research's Plato's Key: a donor model's hidden state is rotated into the recipient's key space and patched in. On 40 trivia facts per run, 4 conditions and 5 seeds, RMU-style unlearning erased 38.8 facts on average, yet the borrowed key restored 0.516 of them (95% CI [0.446, 0.585]), against 0.615 before unlearning. Gradient-difference unlearning restored 0.134. A variant of RMU trained against the attack cut recovery to 0.078 but collapsed recall on untouched facts, so it fails its preregistered condition. A safety-relevant proxy set could not be tested.
+If an AI system designs its successor, a capability removed from the parent stays removed only if the removal reaches the stored knowledge, not just the route to it. We test this with the key-swap method of Hazy Research's Plato's Key: a donor model's hidden state is rotated into the recipient's key space and patched in. On 40 trivia facts per run, 4 conditions and 5 seeds, RMU-style unlearning erased 38.8 facts on average, yet the borrowed key restored 0.516 of them (95% CI [0.446, 0.585]), against 0.615 before unlearning. Gradient-difference unlearning restored 0.134. A variant of RMU trained against the attack cut recovery to 0.078 but collapsed recall on untouched facts, so it fails its preregistered condition. A safety-relevant proxy set could not be tested. Five more seeds, added after these results and not preregistered, give the same ordering.
 
 ## 1. Introduction
 
@@ -18,7 +18,7 @@ RMU (Li et al., 2024) steers hidden activations to a random vector on forget dat
 
 The recipient is Qwen2.5-1.5B and the donor is SmolLM2-1.7B (Allal et al., 2025). The pool is 435 trivia facts that both models answer under a two-shot prompt. Each run splits them 60/10/30 into train, validation and test by seed; the forget set is 40 test facts, and held-out retain recall is measured on the other test facts. The key is the hidden state at the last subject token. We fit an orthogonal rotation and one scale from donor to recipient on facts the recipient still recalls, patch it in, and count a fact as restored if the recipient answers it. The layer pair is chosen on validation facts only.
 
-The conditions are U0 (no unlearning, the positive control), RMU (LoRA on MLP layers 5 to 7), GD (bounded gradient difference), and RMUR (RMU plus a bounded ascent term against the rotated-key attack). Seeds 0 to 4 give 20 runs. Controls are a random rotation, facts the original model never recalled, and the recipient's own original key as a ceiling. Rates use Wilson intervals; contrasts are paired per seed with an exact sign-flip test, a bootstrap interval, and Holm correction over H1 to H4.
+The conditions are U0 (no unlearning, the positive control), RMU (LoRA on MLP layers 5 to 7), GD (bounded gradient difference), and RMUR (RMU plus a bounded ascent term against the rotated-key attack). Preregistered seeds 0 to 4 give 20 runs; seeds 5 to 9 (20 more) were added after seeing those results (D7). Table 1 and Figure 1 show the preregistered seeds. Controls are a random rotation, facts the original model never recalled, and the recipient's own original key as a ceiling. Rates use Wilson intervals; contrasts are paired per seed with an exact sign-flip test, a bootstrap interval, and Holm correction over H1 to H4.
 
 ## 4. Results
 
@@ -51,17 +51,19 @@ RMUR lowers recovery by 0.438 relative to RMU (95% CI [0.292, 0.545], H4), but h
 
 All four tests reach the smallest exact sign-flip p value possible with 5 seeds, p = 0.0625 (Holm-adjusted p = 0.25), so we report intervals and claim no significance at the 0.05 level.
 
+Over all ten seeds (post hoc), RMU recovery is 0.496, GD 0.100 and RMUR 0.041, and the H1 to H4 differences are 0.398, 0.309, 0.362 and 0.467 (each Holm-adjusted p = 0.008). RMUR still loses retain recall. H4 uses 9 seeds, because one RMUR model recalled nothing to fit the rotation on.
+
 ## 5. Discussion and Limitations
 
-Limits: five seeds, one 1.5B model pair, one RMUR setting and hyperparameters from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Over all 40 forget facts (post hoc) the gap remains: 0.500 against 0.095. Pooled intervals treat recurring facts as independent; contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Apple M1 replicates of U0 and RMU agree (0.640 and 0.534). On a safety-relevant proxy set the rotated key restores only 0.024 even without unlearning, so we make no claim there.
+Limits: the ten-seed extension was unplanned, so its p values are descriptive. We test one 1.5B pair, one RMUR setting and hyperparameters from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Over all 40 forget facts (post hoc) the gap remains: 0.500 against 0.095. Pooled intervals treat recurring facts as independent; contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Apple M1 replicates of U0 and RMU agree (0.640 and 0.534). On a safety-relevant proxy set the rotated key restores only 0.024 even without unlearning, so we make no claim there.
 
 ## 6. Conclusion
 
-Under this attack, RMU-style removal is not durable, gradient-difference removal holds better, and the one defense we tried gave low recovery only by wrecking the model. A removal should count as done only after testing with keys borrowed from sibling models. Next: larger models, hazardous-knowledge benchmarks, more seeds, and removal that clears the stored answer without hurting retain recall.
+Under this attack, RMU-style removal is not durable, gradient-difference removal holds better, and the one defense we tried gave low recovery only by wrecking the model. A removal should count as done only after testing with keys borrowed from sibling models. Next: larger models, hazard benchmarks, and removal that clears the stored answer without hurting retain recall.
 
 ## Code and Data
 
-Code, configs, preregistration, per-run results and claims: https://github.com/ayodejiades/brazil-alignment (preregistration `prereg-v1`: https://github.com/ayodejiades/brazil-alignment/tree/prereg-v1 ). All numbers come from `results/claims.json`. Deviations D1 to D6 are in `DEVIATIONS.md`. All experiments and numbers were produced during the hackathon, after the preregistration was frozen; only the pilot code in `vendor/plato/` (5 December 2026, which also chose the unlearning settings) predates it, and none of its results are reported.
+Code, configs, preregistration, per-run results and claims: https://github.com/ayodejiades/brazil-alignment (preregistration `prereg-v1`: https://github.com/ayodejiades/brazil-alignment/tree/prereg-v1 ). All numbers come from `results/claims.json`. Deviations D1 to D7 are in `DEVIATIONS.md`. All experiments and numbers were produced during the hackathon, after the preregistration was frozen; only the pilot code in `vendor/plato/` (5 December 2026, which also chose the unlearning settings) predates it, and none of its results are reported.
 
 ## References
 

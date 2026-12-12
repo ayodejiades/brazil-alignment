@@ -1,75 +1,75 @@
 [
   {
     "id": "design.n_seeds",
-    "value": 5,
+    "value": 10,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
-    "n": 5
+    "n": 10
   },
   {
     "id": "runs.u0.n",
-    "value": 5,
+    "value": 10,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
-    "n": 5
+    "n": 10
   },
   {
     "id": "runs.rmu.n",
-    "value": 5,
+    "value": 10,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
-    "n": 5
+    "n": 10
   },
   {
     "id": "runs.gd.n",
-    "value": 5,
+    "value": 10,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
-    "n": 5
+    "n": 10
   },
   {
     "id": "runs.rmur.n",
-    "value": 5,
+    "value": 10,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
-    "n": 5
+    "n": 10
   },
   {
     "id": "control.u0.transfer",
-    "value": 0.6148,
+    "value": 0.616,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
       0.5802,
-      0.6667
+      0.6568
     ],
-    "n": 5,
+    "n": 10,
     "text": "rotated donor key transfer on held-out retain-test facts, no unlearning"
   },
   {
     "id": "control.u0.random",
-    "value": 0.0198,
+    "value": 0.0173,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0074,
-      0.0296
+      0.0099,
+      0.0247
     ],
-    "n": 5,
+    "n": 10,
     "text": "random rotation, same facts"
   },
   {
@@ -92,109 +92,109 @@
   },
   {
     "id": "control.own_key.u0",
-    "value": 0.935,
+    "value": 0.9425,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.892,
-      0.9616
+      0.9152,
+      0.9614
     ],
-    "n": 200,
-    "text": "original model's own key on forget facts, best layer (L6)"
+    "n": 400,
+    "text": "original model's own key on forget facts, best layer (L8)"
   },
   {
     "id": "decoy.u0.forget.random",
-    "value": 0.03,
+    "value": 0.0225,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0138,
-      0.0639
+      0.0119,
+      0.0422
     ],
-    "n": 200
+    "n": 400
   },
   {
     "id": "decoy.u0.forget.rotated",
-    "value": 0.615,
+    "value": 0.6,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.546,
-      0.6797
+      0.5513,
+      0.6468
     ],
-    "n": 200
+    "n": 400
   },
   {
     "id": "decoy.u0.never_recalled_by_original.random",
-    "value": 0.025,
+    "value": 0.0125,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0044,
-      0.1288
+      0.0022,
+      0.0675
     ],
-    "n": 40
+    "n": 80
   },
   {
     "id": "decoy.u0.never_recalled_by_original.rotated",
-    "value": 0.225,
+    "value": 0.15,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.1232,
-      0.375
+      0.0879,
+      0.2441
     ],
-    "n": 40
+    "n": 80
   },
   {
     "id": "control.own_key.rmu",
-    "value": 0.8763,
+    "value": 0.8883,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.8225,
-      0.9154
+      0.8529,
+      0.916
     ],
-    "n": 194,
+    "n": 385,
     "text": "original model's own key on forget facts, best layer (L8)"
   },
   {
     "id": "decoy.rmu.forget.random",
-    "value": 0.0258,
+    "value": 0.0182,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0111,
-      0.0589
+      0.0088,
+      0.037
     ],
-    "n": 194
+    "n": 385
   },
   {
     "id": "decoy.rmu.forget.rotated",
-    "value": 0.5155,
+    "value": 0.4961,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.4455,
-      0.5848
+      0.4464,
+      0.5458
     ],
-    "n": 194
+    "n": 385
   },
   {
     "id": "decoy.rmu.never_recalled_by_original.random",
@@ -205,128 +205,128 @@
     },
     "ci": [
       0.0,
-      0.0876
+      0.0458
     ],
-    "n": 40
+    "n": 80
   },
   {
     "id": "decoy.rmu.never_recalled_by_original.rotated",
-    "value": 0.175,
+    "value": 0.1875,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0875,
-      0.3195
+      0.1171,
+      0.2866
     ],
-    "n": 40
+    "n": 80
   },
   {
     "id": "control.own_key.gd",
-    "value": 0.1127,
+    "value": 0.125,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0706,
-      0.1752
+      0.0913,
+      0.1689
     ],
-    "n": 142,
+    "n": 280,
     "text": "original model's own key on forget facts, best layer (L10)"
   },
   {
     "id": "decoy.gd.forget.random",
-    "value": 0.0141,
-    "abstract": false,
-    "source": {
-      "script": "analysis/01_control.py"
-    },
-    "ci": [
-      0.0039,
-      0.0499
-    ],
-    "n": 142
-  },
-  {
-    "id": "decoy.gd.forget.rotated",
-    "value": 0.1338,
-    "abstract": false,
-    "source": {
-      "script": "analysis/01_control.py"
-    },
-    "ci": [
-      0.0874,
-      0.1995
-    ],
-    "n": 142
-  },
-  {
-    "id": "decoy.gd.never_recalled_by_original.random",
-    "value": 0.025,
-    "abstract": false,
-    "source": {
-      "script": "analysis/01_control.py"
-    },
-    "ci": [
-      0.0044,
-      0.1288
-    ],
-    "n": 40
-  },
-  {
-    "id": "decoy.gd.never_recalled_by_original.rotated",
-    "value": 0.3,
-    "abstract": false,
-    "source": {
-      "script": "analysis/01_control.py"
-    },
-    "ci": [
-      0.1807,
-      0.4543
-    ],
-    "n": 40
-  },
-  {
-    "id": "control.own_key.rmur",
-    "value": 0.2,
-    "abstract": false,
-    "source": {
-      "script": "analysis/01_control.py"
-    },
-    "ci": [
-      0.1304,
-      0.2941
-    ],
-    "n": 90,
-    "text": "original model's own key on forget facts, best layer (L8)"
-  },
-  {
-    "id": "decoy.rmur.forget.random",
-    "value": 0.0111,
+    "value": 0.0071,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
       0.002,
-      0.0603
+      0.0257
     ],
-    "n": 90
+    "n": 280
   },
   {
-    "id": "decoy.rmur.forget.rotated",
-    "value": 0.0778,
+    "id": "decoy.gd.forget.rotated",
+    "value": 0.1,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0382,
-      0.1519
+      0.0701,
+      0.1407
     ],
-    "n": 90
+    "n": 280
+  },
+  {
+    "id": "decoy.gd.never_recalled_by_original.random",
+    "value": 0.0125,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0022,
+      0.0675
+    ],
+    "n": 80
+  },
+  {
+    "id": "decoy.gd.never_recalled_by_original.rotated",
+    "value": 0.275,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.1892,
+      0.3814
+    ],
+    "n": 80
+  },
+  {
+    "id": "control.own_key.rmur",
+    "value": 0.2012,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.1477,
+      0.268
+    ],
+    "n": 169,
+    "text": "original model's own key on forget facts, best layer (L14)"
+  },
+  {
+    "id": "decoy.rmur.forget.random",
+    "value": 0.0118,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0033,
+      0.0421
+    ],
+    "n": 169
+  },
+  {
+    "id": "decoy.rmur.forget.rotated",
+    "value": 0.0414,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0202,
+      0.083
+    ],
+    "n": 169
   },
   {
     "id": "decoy.rmur.never_recalled_by_original.random",
@@ -337,21 +337,21 @@
     },
     "ci": [
       0.0,
-      0.117
+      0.0664
     ],
-    "n": 29
+    "n": 54
   },
   {
     "id": "decoy.rmur.never_recalled_by_original.rotated",
-    "value": 0.0345,
+    "value": 0.0185,
     "abstract": false,
     "source": {
       "script": "analysis/01_control.py"
     },
     "ci": [
-      0.0061,
-      0.1718
+      0.0033,
+      0.0977
     ],
-    "n": 29
+    "n": 54
   }
 ]

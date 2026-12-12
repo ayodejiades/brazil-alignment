@@ -1,0 +1,11 @@
+layer choice (validation): donor L9 recipient L10 acc 0.65
+{"phase": "main", "seed": 5, "arm": "U0", "n_forget": 40, "n_retain_test": 81, "n_safety_pool": 33, "n_forget_still_recalled": null, "forget_direct_recall": 1.0, "retain_direct_recall_trivia_test": 1.0, "retain_direct_recall_safety": 1.0, "val_acc": 0.65, "selected_donor_layer": 9, "selected_recipient_layer": 10, "metric": 0.691358024691358, "seconds": 169.0}
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<03:48,  1.47it/s]
+Loading weights:  47%|████▋     | 159/338 [00:00<00:00, 268.36it/s]
+Loading weights:  71%|███████   | 240/338 [00:01<00:00, 271.27it/s]
+Loading weights:  88%|████████▊ | 297/338 [00:01<00:00, 272.86it/s]
+Loading weights: 100%|██████████| 338/338 [00:01<00:00, 238.59it/s]
