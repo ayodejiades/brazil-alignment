@@ -30,6 +30,13 @@ def main():
             if n:
                 m, lo, hi = wilson(k, n)
                 claims.append(claim(f"layer.{a.lower()}.L{L}", m, ci=(lo, hi), n=n))
+    for a in ("RMU", "GD"):  # post hoc: same denominator for both methods
+        k, n = pooled(a, None, "forget", ROT)
+        total = sum(r["n_forget"] for r in runs(a).values())
+        if total:
+            m, lo, hi = wilson(k, total)
+            claims.append(claim(f"recovery.{a.lower()}.all_forget", m, ci=(lo, hi), n=total,
+                                text="post hoc: restored facts over all forget facts, erased or not"))
     f = lambda a, key: rate_by_seed(a, None, "forget", key)  # noqa: E731
     h = {"h1": ("RMU", "GD", f("RMU", ROT), f("GD", ROT)),
          "h2": ("RMU", "never-recalled", f("RMU", ROT), rate_by_seed("RMU", None, "never_recalled_by_original", ROT)),

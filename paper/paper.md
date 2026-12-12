@@ -53,7 +53,7 @@ All four tests reach the smallest exact sign-flip p value possible with 5 seeds,
 
 ## 5. Discussion and Limitations
 
-Limits: five seeds. GD recovery is over the 28.4 facts it erased, not all 40. The never-recalled decoy is small (40 pooled facts). Pooled intervals treat facts as independent although they recur across seeds. We tried one RMUR setting, took hyperparameters from one pilot seed, and ran one model pair at 1.5B scale. Main runs used a Kaggle T4; Apple M1 runs of U0 and RMU gave similar recovery (0.640 and 0.534). The safety-relevant proxy set (33 pathogen and toxin facts per run) has no working positive control: the rotated key restores 0.024 there without any unlearning, so we make no claim about it.
+We have five seeds, one model pair at 1.5B scale and one RMUR setting, with hyperparameters taken from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Counting over all 40 forget facts instead of only erased ones (post hoc) keeps the gap: 0.500 against 0.095. Pooled Wilson intervals treat recurring facts as independent; the hypothesis contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Main runs used a Kaggle T4; Apple M1 runs of U0 and RMU gave similar recovery (0.640 and 0.534). On the safety-relevant proxy set (33 facts per run), the rotated key restores only 0.024 even without unlearning, so we make no claim about safety-relevant forgetting.
 
 ## 6. Conclusion
 

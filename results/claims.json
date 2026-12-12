@@ -1,6 +1,6 @@
 {
   "schema": "rops.claims/1",
-  "inputs_sha256": "d17b0ac258ad510fd57f52e428bd918915ec3a3d803e3b83f4d7d62892886d41",
+  "inputs_sha256": "8b3472621be013a44cdd88606502027709c77fcfc77b40fc1a3f50fd395881c2",
   "claims": [
     {
       "id": "cfg",
@@ -857,6 +857,19 @@
             0.5576
           ],
           "n": 5
+        },
+        "all_forget": {
+          "value": 0.5,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            0.4314,
+            0.5686
+          ],
+          "n": 200,
+          "text": "post hoc: restored facts over all forget facts, erased or not"
         }
       },
       "gd": {
@@ -882,6 +895,19 @@
             0.2142
           ],
           "n": 5
+        },
+        "all_forget": {
+          "value": 0.095,
+          "abstract": false,
+          "source": {
+            "script": "analysis/02_main.py"
+          },
+          "ci": [
+            0.0617,
+            0.1436
+          ],
+          "n": 200,
+          "text": "post hoc: restored facts over all forget facts, erased or not"
         }
       },
       "rmur": {

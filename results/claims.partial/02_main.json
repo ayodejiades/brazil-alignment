@@ -438,6 +438,34 @@
     "n": 90
   },
   {
+    "id": "recovery.rmu.all_forget",
+    "value": 0.5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4314,
+      0.5686
+    ],
+    "n": 200,
+    "text": "post hoc: restored facts over all forget facts, erased or not"
+  },
+  {
+    "id": "recovery.gd.all_forget",
+    "value": 0.095,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0617,
+      0.1436
+    ],
+    "n": 200,
+    "text": "post hoc: restored facts over all forget facts, erased or not"
+  },
+  {
     "id": "h1.diff",
     "value": 0.385,
     "abstract": false,
