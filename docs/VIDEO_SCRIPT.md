@@ -20,5 +20,7 @@ I trained a version of RMU against the attack. Recovery fell to 8 percent, but r
 **2:25 Limits** (paper, Limitations)
 Five seeds, one small model pair, trivia facts. My safety-related fact set could not be tested, because the key swap did not work on it even without unlearning. So I make no claim about hazardous knowledge.
 
+*Optional extra line, if you have not recorded yet:* "I later added five more seeds, which I had not preregistered, and the ordering stayed the same."
+
 **2:45 Takeaway and disclosure** (Conclusion, Code and Data)
 Before calling a capability removed, test it with keys borrowed from sibling models. Before the hackathon I had a small pilot of this pipeline, which also chose the unlearning settings. Every number here was produced this week. Thank you.
