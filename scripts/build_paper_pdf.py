@@ -14,15 +14,15 @@ PDF = ROOT / "paper" / "paper.pdf"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CSS = """
-@page { size: Letter; margin: 0.5in; }
-body { font-family: 'Times New Roman', Times, serif; font-size: 9pt; line-height: 1.18; max-width: 7in; margin: 0 auto; }
+@page { size: Letter; margin: 0.45in; }
+body { font-family: 'Times New Roman', Times, serif; font-size: 9pt; line-height: 1.18; max-width: 7.2in; margin: 0 auto; }
 h1 { font-size: 14pt; text-align: center; margin: 0 0 6pt; }
 h2 { font-size: 10.5pt; margin: 6pt 0 2pt; }
 h3 { font-size: 9.5pt; font-style: italic; margin: 6pt 0 2pt; }
 p { margin: 3pt 0; text-align: justify; }
 table { page-break-inside: avoid; border-collapse: collapse; width: 100%; font-size: 9pt; margin: 3pt 0; }
 th, td { border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 2pt 4pt; text-align: left; }
-img { display: block; max-width: 54%; margin: 2pt auto; }
+img { display: block; max-width: 50%; margin: 2pt auto; }
 code { font-size: 9pt; }
 p:has(+ p > img), p:has(> img) { page-break-inside: avoid; }
 .refs p { padding-left: 0.3in; text-indent: -0.3in; font-size: 8pt; text-align: left; }

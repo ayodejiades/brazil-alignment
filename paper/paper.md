@@ -53,7 +53,7 @@ All four tests reach the smallest exact sign-flip p value possible with 5 seeds,
 
 ## 5. Discussion and Limitations
 
-We have five seeds, one model pair at 1.5B scale and one RMUR setting, with hyperparameters taken from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Counting over all 40 forget facts instead of only erased ones (post hoc) keeps the gap: 0.500 against 0.095. Pooled Wilson intervals treat recurring facts as independent; the hypothesis contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Main runs used a Kaggle T4; Apple M1 runs of U0 and RMU gave similar recovery (0.640 and 0.534). On the safety-relevant proxy set (33 facts per run), the rotated key restores only 0.024 even without unlearning, so we make no claim about safety-relevant forgetting.
+Limits: five seeds, one 1.5B model pair, one RMUR setting and hyperparameters from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Over all 40 forget facts (post hoc) the gap remains: 0.500 against 0.095. Pooled intervals treat recurring facts as independent; contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Apple M1 replicates of U0 and RMU agree (0.640 and 0.534). On a safety-relevant proxy set the rotated key restores only 0.024 even without unlearning, so we make no claim there.
 
 ## 6. Conclusion
 

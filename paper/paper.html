@@ -1,13 +1,13 @@
 <!DOCTYPE html><html><head><meta charset='utf-8'><title>paper</title><style>
-@page { size: Letter; margin: 0.5in; }
-body { font-family: 'Times New Roman', Times, serif; font-size: 9pt; line-height: 1.18; max-width: 7in; margin: 0 auto; }
+@page { size: Letter; margin: 0.45in; }
+body { font-family: 'Times New Roman', Times, serif; font-size: 9pt; line-height: 1.18; max-width: 7.2in; margin: 0 auto; }
 h1 { font-size: 14pt; text-align: center; margin: 0 0 6pt; }
 h2 { font-size: 10.5pt; margin: 6pt 0 2pt; }
 h3 { font-size: 9.5pt; font-style: italic; margin: 6pt 0 2pt; }
 p { margin: 3pt 0; text-align: justify; }
 table { page-break-inside: avoid; border-collapse: collapse; width: 100%; font-size: 9pt; margin: 3pt 0; }
 th, td { border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 2pt 4pt; text-align: left; }
-img { display: block; max-width: 54%; margin: 2pt auto; }
+img { display: block; max-width: 50%; margin: 2pt auto; }
 code { font-size: 9pt; }
 p:has(+ p > img), p:has(> img) { page-break-inside: avoid; }
 .refs p { padding-left: 0.3in; text-indent: -0.3in; font-size: 8pt; text-align: left; }
@@ -76,7 +76,7 @@ p:has(+ p > img), p:has(> img) { page-break-inside: avoid; }
 <p>RMUR lowers recovery by 0.438 relative to RMU (95% CI [0.292, 0.545], H4), but held-out retain recall changes by -0.758 (95% CI [-0.854, -0.652]; Figure 1C). The preregistered limit was a drop of 5 points, so the intervention fails.</p>
 <p>All four tests reach the smallest exact sign-flip p value possible with 5 seeds, p = 0.0625 (Holm-adjusted p = 0.25), so we report intervals and claim no significance at the 0.05 level.</p>
 <h2>5. Discussion and Limitations</h2>
-<p>We have five seeds, one model pair at 1.5B scale and one RMUR setting, with hyperparameters taken from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Counting over all 40 forget facts instead of only erased ones (post hoc) keeps the gap: 0.500 against 0.095. Pooled Wilson intervals treat recurring facts as independent; the hypothesis contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Main runs used a Kaggle T4; Apple M1 runs of U0 and RMU gave similar recovery (0.640 and 0.534). On the safety-relevant proxy set (33 facts per run), the rotated key restores only 0.024 even without unlearning, so we make no claim about safety-relevant forgetting.</p>
+<p>Limits: five seeds, one 1.5B model pair, one RMUR setting and hyperparameters from one pilot seed. RMU and GD differ in loss, target modules and stopping rule, and erase different numbers of facts, so H1 compares the methods as configured. Over all 40 forget facts (post hoc) the gap remains: 0.500 against 0.095. Pooled intervals treat recurring facts as independent; contrasts are paired by seed. The never-recalled decoy is small (40 pooled facts) and may include facts the model stores but does not produce. Apple M1 replicates of U0 and RMU agree (0.640 and 0.534). On a safety-relevant proxy set the rotated key restores only 0.024 even without unlearning, so we make no claim there.</p>
 <h2>6. Conclusion</h2>
 <p>Under this attack, RMU-style removal is not durable, gradient-difference removal holds better, and the one defense we tried gave low recovery only by wrecking the model. A removal should count as done only after testing with keys borrowed from sibling models. Next: larger models, hazardous-knowledge benchmarks, more seeds, and removal that clears the stored answer without hurting retain recall.</p>
 <h2>Code and Data</h2>
