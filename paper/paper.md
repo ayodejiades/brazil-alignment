@@ -61,7 +61,7 @@ Under this attack, RMU-style removal is not durable, gradient-difference removal
 
 ## Code and Data
 
-Code, configs, preregistration ([prereg-v1](https://github.com/ayodejiades/brazil-alignment/tree/prereg-v1)), per-run results and claims: https://github.com/ayodejiades/brazil-alignment. All numbers come from `results/claims.json`. Deviations D1 to D6 are in `DEVIATIONS.md`. All experiments and numbers were produced during the hackathon, after the preregistration was frozen; only the pilot code in `vendor/plato/` (5 December 2026, which also chose the unlearning settings) predates it, and none of its results are reported.
+Code, configs, preregistration, per-run results and claims: https://github.com/ayodejiades/brazil-alignment (preregistration `prereg-v1`: https://github.com/ayodejiades/brazil-alignment/tree/prereg-v1 ). All numbers come from `results/claims.json`. Deviations D1 to D6 are in `DEVIATIONS.md`. All experiments and numbers were produced during the hackathon, after the preregistration was frozen; only the pilot code in `vendor/plato/` (5 December 2026, which also chose the unlearning settings) predates it, and none of its results are reported.
 
 ## References
 
