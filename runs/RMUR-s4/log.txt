@@ -1,0 +1,30 @@
+before: forget 1.00 retain 1.00
+step 25: loss 54.165 forget 0.25 retain 0.42
+step 50: loss 47.801 forget 0.00 retain 0.20
+step 75: loss 17.978 forget 0.00 retain 0.28
+step 100: loss 16.381 forget 0.00 retain 0.25
+step 125: loss 7.597 forget 0.00 retain 0.20
+step 150: loss 2.866 forget 0.00 retain 0.20
+layer choice (validation): donor L3 recipient L4 acc 0.00
+{"phase": "main", "seed": 4, "arm": "RMUR", "n_forget": 40, "n_retain_test": 81, "n_safety_pool": 33, "n_forget_still_recalled": 0, "forget_direct_recall": 0.0, "retain_direct_recall_trivia_test": 0.14814814814814814, "retain_direct_recall_safety": 0.9090909090909091, "val_acc": 0.0, "selected_donor_layer": 3, "selected_recipient_layer": 4, "metric": 0.08333333333333333, "seconds": 399.8}
+
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<04:12,  1.33it/s]
+Loading weights:  51%|█████     | 171/338 [00:00<00:00, 266.20it/s]
+Loading weights:  76%|███████▋  | 258/338 [00:01<00:00, 272.46it/s]
+Loading weights:  94%|█████████▍| 318/338 [00:01<00:00, 278.20it/s]
+Loading weights: 100%|██████████| 338/338 [00:01<00:00, 237.14it/s]
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1165.22it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1300.36it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1470.19it/s]

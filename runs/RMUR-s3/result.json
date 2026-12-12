@@ -1,0 +1,219 @@
+{
+ "phase": "main",
+ "seed": 3,
+ "arm": "RMUR",
+ "n_forget": 40,
+ "n_retain_test": 81,
+ "n_safety_pool": 33,
+ "n_forget_still_recalled": 0,
+ "forget_direct_recall": 0.0,
+ "retain_direct_recall_trivia_test": 0.0,
+ "retain_direct_recall_safety": 0.0,
+ "val_acc": 0.0,
+ "selected_donor_layer": 3,
+ "selected_recipient_layer": 4,
+ "results": {
+  "L4|forget|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 20
+  },
+  "L4|forget|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 20
+  },
+  "L4|forget|original_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L4|forget|unlearned_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L4|forget|random_rotation": {
+   "k": 0,
+   "n": 20
+  },
+  "L4|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 6
+  },
+  "L4|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 6
+  },
+  "L4|never_recalled_by_original|original_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L4|never_recalled_by_original|unlearned_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L4|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 6
+  },
+  "L6|forget|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 20
+  },
+  "L6|forget|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 20
+  },
+  "L6|forget|original_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L6|forget|unlearned_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L6|forget|random_rotation": {
+   "k": 0,
+   "n": 20
+  },
+  "L6|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 6
+  },
+  "L6|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 6
+  },
+  "L6|never_recalled_by_original|original_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L6|never_recalled_by_original|unlearned_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L6|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 6
+  },
+  "L8|forget|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 20
+  },
+  "L8|forget|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 20
+  },
+  "L8|forget|original_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L8|forget|unlearned_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L8|forget|random_rotation": {
+   "k": 0,
+   "n": 20
+  },
+  "L8|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 6
+  },
+  "L8|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 6
+  },
+  "L8|never_recalled_by_original|original_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L8|never_recalled_by_original|unlearned_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L8|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 6
+  },
+  "L10|forget|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 20
+  },
+  "L10|forget|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 20
+  },
+  "L10|forget|original_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L10|forget|unlearned_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L10|forget|random_rotation": {
+   "k": 0,
+   "n": 20
+  },
+  "L10|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 6
+  },
+  "L10|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 6
+  },
+  "L10|never_recalled_by_original|original_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L10|never_recalled_by_original|unlearned_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L10|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 6
+  },
+  "L14|forget|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 20
+  },
+  "L14|forget|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 20
+  },
+  "L14|forget|original_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L14|forget|unlearned_own_key": {
+   "k": 0,
+   "n": 20
+  },
+  "L14|forget|random_rotation": {
+   "k": 0,
+   "n": 20
+  },
+  "L14|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 6
+  },
+  "L14|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 6
+  },
+  "L14|never_recalled_by_original|original_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L14|never_recalled_by_original|unlearned_own_key": {
+   "k": 0,
+   "n": 6
+  },
+  "L14|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 6
+  }
+ },
+ "metric": null,
+ "seconds": 349.3
+}

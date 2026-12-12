@@ -1,0 +1,7 @@
+{
+ "fig1_recovery_by_arm.png": "Share of the 40 forget facts per run that a patched key makes the recipient (Qwen2.5-1.5B) answer correctly, pooled over seeds with Wilson 95% intervals, validation-selected layer. U0 is the model before any unlearning (for U0 all forget facts are still recalled, so it shows baseline transfer). Random rotation is the control.",
+ "fig2_decoy_never_recalled.png": "Recovery through the rotated donor key for forgotten facts and for facts the original model never recalled (pooled over seeds, Wilson 95% intervals). The never-recalled set is small (40 pooled facts, 29 for RMUR).",
+ "fig3_retain_tradeoff.png": "One point per run (seed). Horizontal: recall of held-out retain facts after unlearning. Vertical: share of forget facts restored by the rotated donor key. RMUR points sit at low recovery only with low retain recall.",
+ "fig4_recovery_by_layer.png": "Recovery of forgotten facts through the rotated donor key as a function of the recipient layer where the key is patched, per unlearning method (pooled over seeds, Wilson 95% intervals).",
+ "fig_panel.png": "Panels A to D are fig1, fig2, fig3 and fig4 above."
+}

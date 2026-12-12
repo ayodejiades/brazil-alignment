@@ -1,4 +1,3 @@
-doc: <<FILL: Google Doc URL>>
-code: <<FILL: code URL>>
-prereg: prereg-v1
+code: https://github.com/ayodejiades/brazil-alignment
+prereg: https://github.com/ayodejiades/brazil-alignment/tree/prereg-v1
 video: 

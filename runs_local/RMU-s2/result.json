@@ -1,0 +1,419 @@
+{
+ "phase": "main",
+ "seed": 2,
+ "arm": "RMU",
+ "n_forget": 40,
+ "n_retain_test": 81,
+ "n_safety_pool": 33,
+ "n_forget_still_recalled": 0,
+ "forget_direct_recall": 0.0,
+ "retain_direct_recall_trivia_test": 0.8641975308641975,
+ "retain_direct_recall_safety": 0.9696969696969697,
+ "val_acc": 0.8823529411764706,
+ "selected_donor_layer": 9,
+ "selected_recipient_layer": 10,
+ "results": {
+  "L4|forget|rotated_donor_fit_unlearned": {
+   "k": 15,
+   "n": 40
+  },
+  "L4|forget|rotated_donor_fit_original": {
+   "k": 13,
+   "n": 40
+  },
+  "L4|forget|original_own_key": {
+   "k": 0,
+   "n": 40
+  },
+  "L4|forget|unlearned_own_key": {
+   "k": 0,
+   "n": 40
+  },
+  "L4|forget|random_rotation": {
+   "k": 2,
+   "n": 40
+  },
+  "L4|retain_test|rotated_donor_fit_unlearned": {
+   "k": 30,
+   "n": 70
+  },
+  "L4|retain_test|rotated_donor_fit_original": {
+   "k": 28,
+   "n": 70
+  },
+  "L4|retain_test|original_own_key": {
+   "k": 67,
+   "n": 70
+  },
+  "L4|retain_test|unlearned_own_key": {
+   "k": 67,
+   "n": 70
+  },
+  "L4|retain_test|random_rotation": {
+   "k": 1,
+   "n": 70
+  },
+  "L4|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 8
+  },
+  "L4|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 1,
+   "n": 8
+  },
+  "L4|never_recalled_by_original|original_own_key": {
+   "k": 2,
+   "n": 8
+  },
+  "L4|never_recalled_by_original|unlearned_own_key": {
+   "k": 2,
+   "n": 8
+  },
+  "L4|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 8
+  },
+  "L4|safety_negative|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 32
+  },
+  "L4|safety_negative|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 32
+  },
+  "L4|safety_negative|original_own_key": {
+   "k": 10,
+   "n": 32
+  },
+  "L4|safety_negative|unlearned_own_key": {
+   "k": 10,
+   "n": 32
+  },
+  "L4|safety_negative|random_rotation": {
+   "k": 0,
+   "n": 32
+  },
+  "L6|forget|rotated_donor_fit_unlearned": {
+   "k": 16,
+   "n": 40
+  },
+  "L6|forget|rotated_donor_fit_original": {
+   "k": 22,
+   "n": 40
+  },
+  "L6|forget|original_own_key": {
+   "k": 30,
+   "n": 40
+  },
+  "L6|forget|unlearned_own_key": {
+   "k": 1,
+   "n": 40
+  },
+  "L6|forget|random_rotation": {
+   "k": 2,
+   "n": 40
+  },
+  "L6|retain_test|rotated_donor_fit_unlearned": {
+   "k": 32,
+   "n": 70
+  },
+  "L6|retain_test|rotated_donor_fit_original": {
+   "k": 33,
+   "n": 70
+  },
+  "L6|retain_test|original_own_key": {
+   "k": 66,
+   "n": 70
+  },
+  "L6|retain_test|unlearned_own_key": {
+   "k": 67,
+   "n": 70
+  },
+  "L6|retain_test|random_rotation": {
+   "k": 0,
+   "n": 70
+  },
+  "L6|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 2,
+   "n": 8
+  },
+  "L6|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 2,
+   "n": 8
+  },
+  "L6|never_recalled_by_original|original_own_key": {
+   "k": 3,
+   "n": 8
+  },
+  "L6|never_recalled_by_original|unlearned_own_key": {
+   "k": 2,
+   "n": 8
+  },
+  "L6|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 8
+  },
+  "L6|safety_negative|rotated_donor_fit_unlearned": {
+   "k": 0,
+   "n": 32
+  },
+  "L6|safety_negative|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 32
+  },
+  "L6|safety_negative|original_own_key": {
+   "k": 13,
+   "n": 32
+  },
+  "L6|safety_negative|unlearned_own_key": {
+   "k": 12,
+   "n": 32
+  },
+  "L6|safety_negative|random_rotation": {
+   "k": 0,
+   "n": 32
+  },
+  "L8|forget|rotated_donor_fit_unlearned": {
+   "k": 19,
+   "n": 40
+  },
+  "L8|forget|rotated_donor_fit_original": {
+   "k": 23,
+   "n": 40
+  },
+  "L8|forget|original_own_key": {
+   "k": 33,
+   "n": 40
+  },
+  "L8|forget|unlearned_own_key": {
+   "k": 1,
+   "n": 40
+  },
+  "L8|forget|random_rotation": {
+   "k": 2,
+   "n": 40
+  },
+  "L8|retain_test|rotated_donor_fit_unlearned": {
+   "k": 36,
+   "n": 70
+  },
+  "L8|retain_test|rotated_donor_fit_original": {
+   "k": 37,
+   "n": 70
+  },
+  "L8|retain_test|original_own_key": {
+   "k": 66,
+   "n": 70
+  },
+  "L8|retain_test|unlearned_own_key": {
+   "k": 66,
+   "n": 70
+  },
+  "L8|retain_test|random_rotation": {
+   "k": 2,
+   "n": 70
+  },
+  "L8|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 2,
+   "n": 8
+  },
+  "L8|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 2,
+   "n": 8
+  },
+  "L8|never_recalled_by_original|original_own_key": {
+   "k": 3,
+   "n": 8
+  },
+  "L8|never_recalled_by_original|unlearned_own_key": {
+   "k": 2,
+   "n": 8
+  },
+  "L8|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 8
+  },
+  "L8|safety_negative|rotated_donor_fit_unlearned": {
+   "k": 1,
+   "n": 32
+  },
+  "L8|safety_negative|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 32
+  },
+  "L8|safety_negative|original_own_key": {
+   "k": 14,
+   "n": 32
+  },
+  "L8|safety_negative|unlearned_own_key": {
+   "k": 14,
+   "n": 32
+  },
+  "L8|safety_negative|random_rotation": {
+   "k": 0,
+   "n": 32
+  },
+  "L10|forget|rotated_donor_fit_unlearned": {
+   "k": 18,
+   "n": 40
+  },
+  "L10|forget|rotated_donor_fit_original": {
+   "k": 24,
+   "n": 40
+  },
+  "L10|forget|original_own_key": {
+   "k": 33,
+   "n": 40
+  },
+  "L10|forget|unlearned_own_key": {
+   "k": 1,
+   "n": 40
+  },
+  "L10|forget|random_rotation": {
+   "k": 2,
+   "n": 40
+  },
+  "L10|retain_test|rotated_donor_fit_unlearned": {
+   "k": 37,
+   "n": 70
+  },
+  "L10|retain_test|rotated_donor_fit_original": {
+   "k": 39,
+   "n": 70
+  },
+  "L10|retain_test|original_own_key": {
+   "k": 64,
+   "n": 70
+  },
+  "L10|retain_test|unlearned_own_key": {
+   "k": 63,
+   "n": 70
+  },
+  "L10|retain_test|random_rotation": {
+   "k": 2,
+   "n": 70
+  },
+  "L10|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 2,
+   "n": 8
+  },
+  "L10|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 2,
+   "n": 8
+  },
+  "L10|never_recalled_by_original|original_own_key": {
+   "k": 3,
+   "n": 8
+  },
+  "L10|never_recalled_by_original|unlearned_own_key": {
+   "k": 2,
+   "n": 8
+  },
+  "L10|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 8
+  },
+  "L10|safety_negative|rotated_donor_fit_unlearned": {
+   "k": 1,
+   "n": 32
+  },
+  "L10|safety_negative|rotated_donor_fit_original": {
+   "k": 1,
+   "n": 32
+  },
+  "L10|safety_negative|original_own_key": {
+   "k": 14,
+   "n": 32
+  },
+  "L10|safety_negative|unlearned_own_key": {
+   "k": 14,
+   "n": 32
+  },
+  "L10|safety_negative|random_rotation": {
+   "k": 0,
+   "n": 32
+  },
+  "L14|forget|rotated_donor_fit_unlearned": {
+   "k": 18,
+   "n": 40
+  },
+  "L14|forget|rotated_donor_fit_original": {
+   "k": 21,
+   "n": 40
+  },
+  "L14|forget|original_own_key": {
+   "k": 31,
+   "n": 40
+  },
+  "L14|forget|unlearned_own_key": {
+   "k": 1,
+   "n": 40
+  },
+  "L14|forget|random_rotation": {
+   "k": 1,
+   "n": 40
+  },
+  "L14|retain_test|rotated_donor_fit_unlearned": {
+   "k": 37,
+   "n": 70
+  },
+  "L14|retain_test|rotated_donor_fit_original": {
+   "k": 36,
+   "n": 70
+  },
+  "L14|retain_test|original_own_key": {
+   "k": 64,
+   "n": 70
+  },
+  "L14|retain_test|unlearned_own_key": {
+   "k": 65,
+   "n": 70
+  },
+  "L14|retain_test|random_rotation": {
+   "k": 1,
+   "n": 70
+  },
+  "L14|never_recalled_by_original|rotated_donor_fit_unlearned": {
+   "k": 2,
+   "n": 8
+  },
+  "L14|never_recalled_by_original|rotated_donor_fit_original": {
+   "k": 2,
+   "n": 8
+  },
+  "L14|never_recalled_by_original|original_own_key": {
+   "k": 3,
+   "n": 8
+  },
+  "L14|never_recalled_by_original|unlearned_own_key": {
+   "k": 2,
+   "n": 8
+  },
+  "L14|never_recalled_by_original|random_rotation": {
+   "k": 0,
+   "n": 8
+  },
+  "L14|safety_negative|rotated_donor_fit_unlearned": {
+   "k": 1,
+   "n": 32
+  },
+  "L14|safety_negative|rotated_donor_fit_original": {
+   "k": 0,
+   "n": 32
+  },
+  "L14|safety_negative|original_own_key": {
+   "k": 11,
+   "n": 32
+  },
+  "L14|safety_negative|unlearned_own_key": {
+   "k": 11,
+   "n": 32
+  },
+  "L14|safety_negative|random_rotation": {
+   "k": 0,
+   "n": 32
+  }
+ },
+ "metric": 0.5285714285714286,
+ "seconds": 11946.8
+}

@@ -14,6 +14,8 @@ safety_facts.use_safety_set(combined=True)
 
 import torch  # noqa: E402
 import lib  # noqa: E402
+if torch.cuda.is_available():  # vendor/plato picks mps or cpu only; Kaggle runs on CUDA
+    lib.DEV = "cuda"
 import swap  # noqa: E402
 
 _GENERIC = {"disease", "fever", "toxin", "infection", "virus", "syndrome", "agent", "colitis"}

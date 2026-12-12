@@ -1,0 +1,35 @@
+before: forget 1.00 retain 1.00
+step 25: loss 54.440 forget 0.03 retain 0.00
+step 50: loss 15.328 forget 0.05 retain 0.13
+step 75: loss 18.476 forget 0.05 retain 0.00
+step 100: loss 6.910 forget 0.03 retain 0.03
+step 125: loss 6.996 forget 0.00 retain 0.00
+step 150: loss 2.645 forget 0.00 retain 0.00
+layer choice (validation): donor L3 recipient L4 acc 0.00
+{"phase": "main", "seed": 0, "arm": "RMUR", "n_forget": 40, "n_retain_test": 81, "n_safety_pool": 33, "n_forget_still_recalled": 0, "forget_direct_recall": 0.0, "retain_direct_recall_trivia_test": 0.0, "retain_direct_recall_safety": 0.0, "val_acc": 0.0, "selected_donor_layer": 3, "selected_recipient_layer": 4, "metric": null, "seconds": 376.4}
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<03:27,  1.63it/s]
+Loading weights:  44%|████▍     | 148/338 [00:00<00:00, 266.50it/s]
+Loading weights:  64%|██████▍   | 218/338 [00:00<00:00, 284.89it/s]
+Loading weights:  80%|████████  | 271/338 [00:01<00:00, 265.60it/s]
+Loading weights:  92%|█████████▏| 312/338 [00:01<00:00, 274.48it/s]
+Loading weights: 100%|██████████| 338/338 [00:01<00:00, 240.04it/s]
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 24.33it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 24.25it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 27.16it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 27.07it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+Fetching 21 files:  57%|█████▋    | 12/21 [00:00<00:00, 116.83it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 151.78it/s]

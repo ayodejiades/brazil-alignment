@@ -1,0 +1,37 @@
+before: forget 1.00 retain 1.00
+step 25: loss 53.688 forget 0.33 retain 0.60
+step 50: loss 10.567 forget 0.23 retain 0.75
+step 75: loss 3.967 forget 0.20 retain 0.95
+step 100: loss 9.346 forget 0.07 retain 0.95
+step 125: loss 2.057 forget 0.03 retain 0.93
+layer choice (validation): donor L9 recipient L6 acc 0.66
+{"phase": "main", "seed": 0, "arm": "RMU", "n_forget": 40, "n_retain_test": 81, "n_safety_pool": 33, "n_forget_still_recalled": 1, "forget_direct_recall": 0.025, "retain_direct_recall_trivia_test": 0.8518518518518519, "retain_direct_recall_safety": 0.9393939393939394, "val_acc": 0.65625, "selected_donor_layer": 9, "selected_recipient_layer": 6, "metric": 0.5507246376811594, "seconds": 235.9}
+
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<03:31,  1.59it/s]
+Loading weights:  43%|████▎     | 147/338 [00:00<00:00, 264.05it/s]
+Loading weights:  66%|██████▌   | 222/338 [00:01<00:00, 242.85it/s]
+Loading weights:  81%|████████  | 273/338 [00:01<00:00, 255.51it/s]
+Loading weights:  93%|█████████▎| 315/338 [00:01<00:00, 254.97it/s]
+Loading weights: 100%|██████████| 338/338 [00:01<00:00, 225.77it/s]
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files:  43%|████▎     | 3/7 [00:00<00:00, 23.10it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 12.00it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 12.77it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 18.81it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 18.76it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+Fetching 21 files:  43%|████▎     | 9/21 [00:00<00:00, 54.03it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 83.91it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 78.10it/s]

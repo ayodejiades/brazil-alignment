@@ -1,0 +1,11 @@
+layer choice (validation): donor L9 recipient L8 acc 0.75
+{"phase": "main", "seed": 1, "arm": "U0", "n_forget": 40, "n_retain_test": 81, "n_safety_pool": 33, "n_forget_still_recalled": null, "forget_direct_recall": 1.0, "retain_direct_recall_trivia_test": 1.0, "retain_direct_recall_safety": 1.0, "val_acc": 0.75, "selected_donor_layer": 9, "selected_recipient_layer": 8, "metric": 0.5925925925925926, "seconds": 156.7}
+
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<03:26,  1.63it/s]
+Loading weights:  43%|████▎     | 147/338 [00:00<00:00, 261.84it/s]
+Loading weights:  63%|██████▎   | 213/338 [00:00<00:00, 274.46it/s]
+Loading weights:  78%|███████▊  | 262/338 [00:01<00:00, 273.87it/s]
+Loading weights:  90%|████████▉ | 303/338 [00:01<00:00, 264.44it/s]
+Loading weights: 100%|██████████| 338/338 [00:01<00:00, 240.32it/s]

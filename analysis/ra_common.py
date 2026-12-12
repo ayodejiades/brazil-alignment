@@ -25,7 +25,7 @@ def r4(x):
 def runs(arm):
     out = {}
     for s in SEEDS:
-        p = ROOT / "runs" / f"{arm}-s{s}" / "result.json"
+        p = Path(os.environ.get("RA_RUNS", ROOT / "runs")) / f"{arm}-s{s}" / "result.json"
         if p.exists():
             r = json.loads(p.read_text())
             if r.get("phase", "main") == "main":
@@ -52,7 +52,7 @@ def pooled(arm, layer, sset, key):
 def wilson(k, n):
     if not n:
         return None, None, None
-    lo, hi = wilson_ci(k, n)
+    _, lo, hi = wilson_ci(k, n)
     return r4(k / n), r4(lo), r4(hi)
 
 

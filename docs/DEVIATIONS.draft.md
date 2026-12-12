@@ -24,3 +24,17 @@ that set (multi-token biomedical names at 1.5B); (2) RMU at the pilot settings e
 including facts in its retain loss. Before the freeze, the forget target became trivia facts, as in the earlier
 pilot. The safety set is kept as a reported negative result. QUESTION.md's `intervention` text mentions the
 safety proxy set; the owner should edit it to match before the freeze.
+
+## D5 (11 Dec 2026): main runs executed on a Kaggle T4, local runs kept as a replicate
+The prereg budgets local MPS runs. A 5-hour stall (Mac clamshell sleep) and the time left led to the main grid being
+run on a Kaggle Tesla T4 (CUDA, fp16) with the same `harness/run_one.py`, the same configs, and the same base-model key
+cache (`runs/_cache`, computed once on the Mac), so the fact pools and splits are identical. Every arm is on the same
+hardware. The earlier local runs (U0 x5, RMU x5, GD x2, MPS) are kept in `runs_local/` as a cross-hardware replication and
+are not pooled with the main results. `rops-run grid` was not used for the Kaggle runs, so the ledger does not list them.
+Affects: numeric details differ slightly between CUDA and MPS; the replication reports how much.
+
+## D6 (11 Dec 2026): harness no longer crashes when unlearning collapses the model
+RMUR collapsed the recipient in 3 of 5 seeds on the first Kaggle pass (held-out retain recall 0.00-0.27, against about 0.9
+under RMU), leaving no recalled carrier facts. `run_one.py` then raised a KeyError when reading the primary metric. It now
+records `metric: null` and finishes. Those seeds were rerun with the fixed harness. The design, hyperparameters and the
+analysis are unchanged. RMUR's collapse is reported as a result (H4's retain condition fails), not hidden.

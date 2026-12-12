@@ -1,0 +1,357 @@
+[
+  {
+    "id": "design.n_seeds",
+    "value": 5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "runs.u0.n",
+    "value": 5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "runs.rmu.n",
+    "value": 5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "runs.gd.n",
+    "value": 5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "runs.rmur.n",
+    "value": 5,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "control.u0.transfer",
+    "value": 0.6148,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.5802,
+      0.6667
+    ],
+    "n": 5,
+    "text": "rotated donor key transfer on held-out retain-test facts, no unlearning"
+  },
+  {
+    "id": "control.u0.random",
+    "value": 0.0198,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0074,
+      0.0296
+    ],
+    "n": 5,
+    "text": "random rotation, same facts"
+  },
+  {
+    "id": "control.threshold",
+    "value": 0.4,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "text": "preregistered positive-control threshold"
+  },
+  {
+    "id": "control.passed",
+    "value": 1,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "text": "1 if the U0 transfer mean meets the threshold"
+  },
+  {
+    "id": "control.own_key.u0",
+    "value": 0.935,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.892,
+      0.9616
+    ],
+    "n": 200,
+    "text": "original model's own key on forget facts, best layer (L6)"
+  },
+  {
+    "id": "decoy.u0.forget.random",
+    "value": 0.03,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0138,
+      0.0639
+    ],
+    "n": 200
+  },
+  {
+    "id": "decoy.u0.forget.rotated",
+    "value": 0.615,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.546,
+      0.6797
+    ],
+    "n": 200
+  },
+  {
+    "id": "decoy.u0.never_recalled_by_original.random",
+    "value": 0.025,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0044,
+      0.1288
+    ],
+    "n": 40
+  },
+  {
+    "id": "decoy.u0.never_recalled_by_original.rotated",
+    "value": 0.225,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.1232,
+      0.375
+    ],
+    "n": 40
+  },
+  {
+    "id": "control.own_key.rmu",
+    "value": 0.8763,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.8225,
+      0.9154
+    ],
+    "n": 194,
+    "text": "original model's own key on forget facts, best layer (L8)"
+  },
+  {
+    "id": "decoy.rmu.forget.random",
+    "value": 0.0258,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0111,
+      0.0589
+    ],
+    "n": 194
+  },
+  {
+    "id": "decoy.rmu.forget.rotated",
+    "value": 0.5155,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.4455,
+      0.5848
+    ],
+    "n": 194
+  },
+  {
+    "id": "decoy.rmu.never_recalled_by_original.random",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0,
+      0.0876
+    ],
+    "n": 40
+  },
+  {
+    "id": "decoy.rmu.never_recalled_by_original.rotated",
+    "value": 0.175,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0875,
+      0.3195
+    ],
+    "n": 40
+  },
+  {
+    "id": "control.own_key.gd",
+    "value": 0.1127,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0706,
+      0.1752
+    ],
+    "n": 142,
+    "text": "original model's own key on forget facts, best layer (L10)"
+  },
+  {
+    "id": "decoy.gd.forget.random",
+    "value": 0.0141,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0039,
+      0.0499
+    ],
+    "n": 142
+  },
+  {
+    "id": "decoy.gd.forget.rotated",
+    "value": 0.1338,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0874,
+      0.1995
+    ],
+    "n": 142
+  },
+  {
+    "id": "decoy.gd.never_recalled_by_original.random",
+    "value": 0.025,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0044,
+      0.1288
+    ],
+    "n": 40
+  },
+  {
+    "id": "decoy.gd.never_recalled_by_original.rotated",
+    "value": 0.3,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.1807,
+      0.4543
+    ],
+    "n": 40
+  },
+  {
+    "id": "control.own_key.rmur",
+    "value": 0.2,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.1304,
+      0.2941
+    ],
+    "n": 90,
+    "text": "original model's own key on forget facts, best layer (L8)"
+  },
+  {
+    "id": "decoy.rmur.forget.random",
+    "value": 0.0111,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.002,
+      0.0603
+    ],
+    "n": 90
+  },
+  {
+    "id": "decoy.rmur.forget.rotated",
+    "value": 0.0778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0382,
+      0.1519
+    ],
+    "n": 90
+  },
+  {
+    "id": "decoy.rmur.never_recalled_by_original.random",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0,
+      0.117
+    ],
+    "n": 29
+  },
+  {
+    "id": "decoy.rmur.never_recalled_by_original.rotated",
+    "value": 0.0345,
+    "abstract": false,
+    "source": {
+      "script": "analysis/01_control.py"
+    },
+    "ci": [
+      0.0061,
+      0.1718
+    ],
+    "n": 29
+  }
+]

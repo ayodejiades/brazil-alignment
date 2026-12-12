@@ -1,0 +1,210 @@
+[
+  {
+    "id": "safety.u0.rotated",
+    "value": 0.0242,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.0095,
+      0.0607
+    ],
+    "n": 165,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.u0.own_key",
+    "value": 0.4121,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.3398,
+      0.4884
+    ],
+    "n": 165,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.u0.random",
+    "value": 0.0303,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.013,
+      0.069
+    ],
+    "n": 165,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.u0.pool",
+    "value": 33.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "n": 5,
+    "text": "safety facts both models recall, mean per run"
+  },
+  {
+    "id": "safety.rmu.rotated",
+    "value": 0.0194,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.0066,
+      0.0554
+    ],
+    "n": 155,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.rmu.own_key",
+    "value": 0.4323,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.3568,
+      0.511
+    ],
+    "n": 155,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.rmu.random",
+    "value": 0.0065,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.0011,
+      0.0356
+    ],
+    "n": 155,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.rmu.pool",
+    "value": 33.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "n": 5,
+    "text": "safety facts both models recall, mean per run"
+  },
+  {
+    "id": "safety.gd.rotated",
+    "value": 0.0182,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.0062,
+      0.0521
+    ],
+    "n": 165,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.gd.own_key",
+    "value": 0.4121,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.3398,
+      0.4884
+    ],
+    "n": 165,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.gd.random",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.0,
+      0.0228
+    ],
+    "n": 165,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.gd.pool",
+    "value": 33.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "n": 5,
+    "text": "safety facts both models recall, mean per run"
+  },
+  {
+    "id": "safety.rmur.rotated",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      -0.0,
+      0.0771
+    ],
+    "n": 46,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.rmur.own_key",
+    "value": 0.3043,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      0.1908,
+      0.4481
+    ],
+    "n": 46,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.rmur.random",
+    "value": 0.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "ci": [
+      -0.0,
+      0.0771
+    ],
+    "n": 46,
+    "text": "swap transfer on safety-relevant proxy facts; positive control fails here"
+  },
+  {
+    "id": "safety.rmur.pool",
+    "value": 33.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/03_safety.py"
+    },
+    "n": 5,
+    "text": "safety facts both models recall, mean per run"
+  }
+]

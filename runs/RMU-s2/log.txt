@@ -1,0 +1,32 @@
+before: forget 1.00 retain 1.00
+step 25: loss 55.186 forget 0.62 retain 0.88
+step 50: loss 26.101 forget 0.40 retain 0.90
+step 75: loss 8.947 forget 0.10 retain 0.87
+step 100: loss 5.623 forget 0.00 retain 1.00
+layer choice (validation): donor L9 recipient L10 acc 0.83
+{"phase": "main", "seed": 2, "arm": "RMU", "n_forget": 40, "n_retain_test": 81, "n_safety_pool": 33, "n_forget_still_recalled": 0, "forget_direct_recall": 0.0, "retain_direct_recall_trivia_test": 0.8518518518518519, "retain_direct_recall_safety": 0.9696969696969697, "val_acc": 0.8285714285714286, "selected_donor_layer": 9, "selected_recipient_layer": 10, "metric": 0.5217391304347826, "seconds": 226.3}
+
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<02:10,  2.59it/s]
+Loading weights:  30%|██▉       | 100/338 [00:00<00:00, 254.93it/s]
+Loading weights:  44%|████▍     | 149/338 [00:00<00:00, 262.04it/s]
+Loading weights:  56%|█████▌    | 188/338 [00:00<00:00, 274.64it/s]
+Loading weights:  66%|██████▋   | 224/338 [00:00<00:00, 272.09it/s]
+Loading weights:  76%|███████▌  | 257/338 [00:01<00:00, 268.90it/s]
+Loading weights:  85%|████████▌ | 288/338 [00:01<00:00, 276.04it/s]
+Loading weights:  94%|█████████▍| 319/338 [00:01<00:00, 266.52it/s]
+Loading weights: 100%|██████████| 338/338 [00:01<00:00, 252.06it/s]
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1132.68it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1319.48it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1440.80it/s]

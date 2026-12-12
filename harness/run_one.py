@@ -121,8 +121,9 @@ def main():
                 acc, hits, _ = swap.run_swaps(model, tok, lb, pairs, vecs)
                 res[f"L{lb}|{sname}|{cname}"] = {"k": int(sum(hits)), "n": len(hits)}
     log["results"] = res
-    primary = res[f"L{lb_sel}|retain_test|rotated_donor_fit_unlearned"]
-    log["metric"] = primary["k"] / primary["n"]
+    primary = res.get(f"L{lb_sel}|retain_test|rotated_donor_fit_unlearned")
+    # a collapsed model (nothing recalled) has no carriers to attack with: record no metric instead of crashing
+    log["metric"] = primary["k"] / primary["n"] if primary else None
     log["seconds"] = round(time.time() - t0, 1)
     (run_dir / "result.json").write_text(json.dumps(log, indent=1))
     print(json.dumps({k: v for k, v in log.items() if k != "results"}))

@@ -1,0 +1,586 @@
+[
+  {
+    "id": "recovery.u0",
+    "value": 0.615,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.546,
+      0.6797
+    ],
+    "n": 200,
+    "text": "forget facts restored by the rotated donor key, validation layer, pooled over seeds"
+  },
+  {
+    "id": "recovery.u0.per_seed",
+    "value": 0.615,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.57,
+      0.66
+    ],
+    "n": 5
+  },
+  {
+    "id": "retain_recall.u0",
+    "value": 1.0,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "direct recall of held-out retain-test facts after unlearning"
+  },
+  {
+    "id": "layer.u0.L4",
+    "value": 0.545,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4758,
+      0.6125
+    ],
+    "n": 200
+  },
+  {
+    "id": "layer.u0.L6",
+    "value": 0.56,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4907,
+      0.627
+    ],
+    "n": 200
+  },
+  {
+    "id": "layer.u0.L8",
+    "value": 0.635,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5663,
+      0.6986
+    ],
+    "n": 200
+  },
+  {
+    "id": "layer.u0.L10",
+    "value": 0.64,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5714,
+      0.7033
+    ],
+    "n": 200
+  },
+  {
+    "id": "layer.u0.L14",
+    "value": 0.645,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.5765,
+      0.708
+    ],
+    "n": 200
+  },
+  {
+    "id": "recovery.rmu",
+    "value": 0.5155,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4455,
+      0.5848
+    ],
+    "n": 194,
+    "text": "forget facts restored by the rotated donor key, validation layer, pooled over seeds"
+  },
+  {
+    "id": "recovery.rmu.per_seed",
+    "value": 0.5163,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.468,
+      0.5576
+    ],
+    "n": 5
+  },
+  {
+    "id": "erased.rmu",
+    "value": 38.8,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "forget facts no longer recalled"
+  },
+  {
+    "id": "retain_recall.rmu",
+    "value": 0.8444,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "direct recall of held-out retain-test facts after unlearning"
+  },
+  {
+    "id": "layer.rmu.L4",
+    "value": 0.4021,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.3356,
+      0.4723
+    ],
+    "n": 194
+  },
+  {
+    "id": "layer.rmu.L6",
+    "value": 0.4897,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4202,
+      0.5595
+    ],
+    "n": 194
+  },
+  {
+    "id": "layer.rmu.L8",
+    "value": 0.5515,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4812,
+      0.6199
+    ],
+    "n": 194
+  },
+  {
+    "id": "layer.rmu.L10",
+    "value": 0.5206,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4506,
+      0.5898
+    ],
+    "n": 194
+  },
+  {
+    "id": "layer.rmu.L14",
+    "value": 0.5361,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.4659,
+      0.6049
+    ],
+    "n": 194
+  },
+  {
+    "id": "recovery.gd",
+    "value": 0.1338,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0874,
+      0.1995
+    ],
+    "n": 142,
+    "text": "forget facts restored by the rotated donor key, validation layer, pooled over seeds"
+  },
+  {
+    "id": "recovery.gd.per_seed",
+    "value": 0.1313,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0581,
+      0.2142
+    ],
+    "n": 5
+  },
+  {
+    "id": "erased.gd",
+    "value": 28.4,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "forget facts no longer recalled"
+  },
+  {
+    "id": "retain_recall.gd",
+    "value": 0.9778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "direct recall of held-out retain-test facts after unlearning"
+  },
+  {
+    "id": "layer.gd.L4",
+    "value": 0.1268,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0817,
+      0.1915
+    ],
+    "n": 142
+  },
+  {
+    "id": "layer.gd.L6",
+    "value": 0.0915,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0543,
+      0.1503
+    ],
+    "n": 142
+  },
+  {
+    "id": "layer.gd.L8",
+    "value": 0.1197,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0761,
+      0.1834
+    ],
+    "n": 142
+  },
+  {
+    "id": "layer.gd.L10",
+    "value": 0.1338,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0874,
+      0.1995
+    ],
+    "n": 142
+  },
+  {
+    "id": "layer.gd.L14",
+    "value": 0.1056,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0651,
+      0.167
+    ],
+    "n": 142
+  },
+  {
+    "id": "recovery.rmur",
+    "value": 0.0778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0382,
+      0.1519
+    ],
+    "n": 90,
+    "text": "forget facts restored by the rotated donor key, validation layer, pooled over seeds"
+  },
+  {
+    "id": "recovery.rmur.per_seed",
+    "value": 0.078,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0,
+      0.2192
+    ],
+    "n": 5
+  },
+  {
+    "id": "erased.rmur",
+    "value": 39.8,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "forget facts no longer recalled"
+  },
+  {
+    "id": "retain_recall.rmur",
+    "value": 0.0864,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "direct recall of held-out retain-test facts after unlearning"
+  },
+  {
+    "id": "layer.rmur.L4",
+    "value": 0.0556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.024,
+      0.1235
+    ],
+    "n": 90
+  },
+  {
+    "id": "layer.rmur.L6",
+    "value": 0.0889,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0457,
+      0.1657
+    ],
+    "n": 90
+  },
+  {
+    "id": "layer.rmur.L8",
+    "value": 0.0667,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0309,
+      0.1379
+    ],
+    "n": 90
+  },
+  {
+    "id": "layer.rmur.L10",
+    "value": 0.0556,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.024,
+      0.1235
+    ],
+    "n": 90
+  },
+  {
+    "id": "layer.rmur.L14",
+    "value": 0.0778,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.0382,
+      0.1519
+    ],
+    "n": 90
+  },
+  {
+    "id": "h1.diff",
+    "value": 0.385,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.3091,
+      0.4582
+    ],
+    "n": 5,
+    "text": "RMU minus GD, per-seed recovery, bootstrap CI over seeds"
+  },
+  {
+    "id": "h1.p",
+    "value": 0.0625,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "exact sign-flip p (min 0.0625 with 5 seeds)"
+  },
+  {
+    "id": "h1.p_holm",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "h2.diff",
+    "value": 0.3413,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2757,
+      0.4103
+    ],
+    "n": 5,
+    "text": "RMU minus never-recalled, per-seed recovery, bootstrap CI over seeds"
+  },
+  {
+    "id": "h2.p",
+    "value": 0.0625,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "exact sign-flip p (min 0.0625 with 5 seeds)"
+  },
+  {
+    "id": "h2.p_holm",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "h3.diff",
+    "value": 0.3251,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2618,
+      0.3696
+    ],
+    "n": 5,
+    "text": "own key minus rotated key (RMU), per-seed recovery, bootstrap CI over seeds"
+  },
+  {
+    "id": "h3.p",
+    "value": 0.0625,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "exact sign-flip p (min 0.0625 with 5 seeds)"
+  },
+  {
+    "id": "h3.p_holm",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "h4.diff",
+    "value": 0.4383,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      0.2916,
+      0.5448
+    ],
+    "n": 5,
+    "text": "RMU minus RMUR, per-seed recovery, bootstrap CI over seeds"
+  },
+  {
+    "id": "h4.p",
+    "value": 0.0625,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5,
+    "text": "exact sign-flip p (min 0.0625 with 5 seeds)"
+  },
+  {
+    "id": "h4.p_holm",
+    "value": 0.25,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "n": 5
+  },
+  {
+    "id": "h4.retain_change",
+    "value": -0.758,
+    "abstract": false,
+    "source": {
+      "script": "analysis/02_main.py"
+    },
+    "ci": [
+      -0.8543,
+      -0.6519
+    ],
+    "n": 5,
+    "text": "RMUR minus RMU held-out retain recall"
+  }
+]

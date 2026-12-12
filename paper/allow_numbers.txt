@@ -1,3 +1,7 @@
 95 confidence level in "95% CI"
 99 confidence level in "99% CI"
 100 percent scale
+
+435 size of the trivia fact pool (harness/common.py N_TRIVIA minus the safety facts)
+0.534 Apple M1 (MPS) replicate recovery for RMU, runs_local/, analysis described in AGENT_NOTES.md
+0.640 Apple M1 (MPS) replicate recovery for U0, runs_local/
