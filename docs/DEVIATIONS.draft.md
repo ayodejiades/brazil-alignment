@@ -38,3 +38,10 @@ RMUR collapsed the recipient in 3 of 5 seeds on the first Kaggle pass (held-out 
 under RMU), leaving no recalled carrier facts. `run_one.py` then raised a KeyError when reading the primary metric. It now
 records `metric: null` and finishes. Those seeds were rerun with the fixed harness. The design, hyperparameters and the
 analysis are unchanged. RMUR's collapse is reported as a result (H4's retain condition fails), not hidden.
+
+## D7 (12 Dec 2026): seeds 5-9 added after the five-seed results were seen
+The prereg fixes seeds 0-4. With 5 seeds the exact sign-flip p cannot go below 0.0625. On 12 Dec, after seeing those
+results, seeds 5-9 were added for all four arms, with the same harness, configs, settings and hardware (Kaggle T4).
+Because the decision came after the first results, the 10-seed tests are not preregistered: the 5-seed results remain
+the preregistered ones and are reported with them. All added seeds are reported whatever they show; if any run is
+missing at submission, the 10-seed analysis is dropped rather than reported on a subset.
